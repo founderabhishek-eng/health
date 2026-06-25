@@ -1,0 +1,24 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-dotenv
+python-multipart
+anthropic
+python-jose[cryptography]
+passlib[bcrypt]
+
+# PDF text extraction
+pdfplumber
+
+# Image OCR (optional — needed for image uploads and scanned PDFs)
+# Also install system package: apt install tesseract-ocr (Linux) or brew install tesseract (Mac)
+pillow
+pytesseract
+
+# Scanned PDF support (optional)
+pymupdf
+
+# For MedGemma HuggingFace backend (optional)
+# transformers
+# torch
+# accelerate
